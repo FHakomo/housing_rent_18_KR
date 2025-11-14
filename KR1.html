@@ -19,11 +19,13 @@
     <h3>Варіанти квартири в Києві</h3>
     <p>Вулиця Віктора Некрасова, однокімнатна. Ціна: <strong>22000 грн</strong></p>
     <p>проспект Маршала Рокосовського, 3-Б, однокімнатна. Ціна: <strong>10000 грн</strong></p>
+    <p>вулиця Героїв полку «Азов», 3-Б, однокімнатна. Ціна: <strong>8500 грн</strong></p>
     <p class="result" id="mininal"></p>
     <script>
       let price1 = 22000;
       let price2 = 10000;
-      let mininal = Math.min(price1,price2)
+      let price3 = 8500;
+      let mininal = Math.min(price1,price2,price3)
       alert("Мінімальна сума оренди це " + mininal + " грн");
       document.getElementById("mininal").textContent =
         "Мінімальна сума оренди: " + mininal + " грн";
